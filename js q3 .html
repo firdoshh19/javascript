@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //	Student Grade Calculator Take marks (0–100) from the user and display the grade: 90–100 → A+, 80–89 → A, 70–79 → B, 60–69 → C, 50–59 → D, below 50 → Fail
+      
+       let x=prompt("enter your grade");
+       let y=Number(x)
+       console.log(y);
+       console.log(typeof(y));
+
+       if(y<=100 && y>=90){
+         alert( grade="a+");
+        console.log("a+");
+        
+       }
+       else if(y<=90 && y>=80){
+        alert(grade="a");
+        console.log("a");
+       }
+       else if(y<=80 && y>=70){
+        alert(grade="b");
+        console.log("b");
+       }
+       else if(y<=70 && y>=60){
+        alert(grade="c");
+        console.log("c");
+       }
+       else if(y<=60 && y>=50){
+        alert(grade="d");
+        console.log("d");
+       }
+       else if(y<=50 && y>=0){
+        alert(grade="fail");
+        console.log("fail");
+       }
+       
+       
+
+
+
+
+
+
+    </script>
+</body>
+</html>
